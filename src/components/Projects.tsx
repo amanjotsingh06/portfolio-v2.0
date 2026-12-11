@@ -14,7 +14,7 @@ type Project = {
 }
 
 const projects: Project[] = [
-  { number: '01', name: 'AI Resume Coach', type: 'AI / CAREER TOOLS', description: 'A practical way to sharpen a resume and make the next application stronger.', image: '/Ai-resume-coach.png', alt: 'AI Resume Coach project screenshot', github: 'https://github.com/amanjotsingh06/ai-resume-coach', color: 'red' },
+  { number: '01', name: 'AI Resume Coach', type: 'AI / CAREER TOOLS', description: 'A practical way to sharpen a resume and make the next application stronger.', image: '/Ai-Resume-Coach.png', alt: 'AI Resume Coach project screenshot', github: 'https://github.com/amanjotsingh06/ai-resume-coach', color: 'red' },
   { number: '02', name: 'Watchparty', type: 'SOCIAL / WEB APP', description: 'A shared viewing space designed to make watching together feel easy.', image: '/Watchparty.png', alt: 'Watchparty project screenshot', github: 'https://github.com/amanjotsingh06/watchparty', demo: 'https://watchparty06.vercel.app/', color: 'blue' },
   { number: '03', name: 'Hand Cricket', type: 'GAME / INTERACTIVE', description: 'A familiar playground game brought to the browser with a quick, playful interface.', image: '/handcricket.png', alt: 'Hand Cricket project screenshot', github: 'https://github.com/amanjotsingh06/handcricket', demo: 'https://hand-cricket06.vercel.app/', color: 'yellow' },
 ]
