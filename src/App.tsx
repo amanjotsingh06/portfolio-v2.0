@@ -1,45 +1,34 @@
-import { useEffect, useState, useRef } from 'react'
-import { AnimatePresence } from 'framer-motion'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import Story from './components/Story'
-import Skills from './components/Skills'
-import Projects from './components/Projects'
-import Vision from './components/Vision'
-import Education from './components/Education'
+import './index.css'
+import About from './components/About'
 import Contact from './components/Contact'
-import CustomCursor from './components/CustomCursor'
-import ScrollProgress from './components/ScrollProgress'
-import ParticleField from './components/ParticleField'
+import Footer from './components/Footer'
+import Hero from './components/Hero'
+import Learning from './components/Learning'
+import Navbar from './components/Navbar'
+import Projects from './components/Projects'
+import ScrollAnimations from './components/ScrollAnimations'
+import Services from './components/Services'
+import TechStack from './components/TechStack'
+import Testimonials from './components/Testimonials'
 
-function App() {
-  const [isLoaded, setIsLoaded] = useState(false)
-  const containerRef = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    const timer = setTimeout(() => setIsLoaded(true), 300)
-    return () => clearTimeout(timer)
-  }, [])
-
+export default function App() {
   return (
-    <AnimatePresence>
-      <div ref={containerRef} className="relative min-h-screen bg-navy-950">
-        <CustomCursor />
-        <ScrollProgress />
-        <ParticleField />
+    <>
+      <ScrollAnimations />
+      <div className="zine">
         <Navbar />
         <main>
-          <Hero isLoaded={isLoaded} />
-          <Story />
-          <Skills />
+          <Hero />
           <Projects />
-          <Vision />
-          <Education />
+          <TechStack />
+          <About />
+          <Learning />
+          <Testimonials />
+          <Services />
           <Contact />
         </main>
+        <Footer />
       </div>
-    </AnimatePresence>
+    </>
   )
 }
-
-export default App
